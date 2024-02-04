@@ -68,3 +68,6 @@ flutter {
 dependencies {
     implementation 'com.android.support:multidex:2.0.1'
 }
+
+// >> GIT_ALL_IN_ONE:preBuildStartApi
+// << GIT_ALL_IN_ONE:preBuildStartApi
